@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/announce-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Announcement` `Embed` `Bot` `Code`
 
 ## 🚀 Setup
