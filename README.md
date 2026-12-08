@@ -2,7 +2,7 @@
 
 > A ready /announce slash command: sends an embed announcement to any channel you pick with a title, text, an optional image and four colors, supports multiple lines, never pings @everyone, and checks the bot's permissions in the target channel.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/announce-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/announce-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Announcement` `Embed` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`announce.js`](announce.js).
 أمر سلاش /announce جاهز: يرسل إعلان بشكل امبيد في أي روم تحدده مع عنوان ونص وصورة اختيارية وأربعة ألوان، ويدعم أسطر متعددة، وما يمنشن @everyone أبداً، مع فحص صلاحيات البوت في الروم.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/announce-command/releases)
